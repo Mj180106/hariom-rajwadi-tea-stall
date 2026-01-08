@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroImage from "@assets/stock_images/indian_tea_stall_cut_c653bd9d.jpg";
+import heroImage from "@assets/WhatsApp_Image_2026-01-08_at_5.48.27_PM_1767892133569.jpeg";
 import { Navigation } from "@/components/Navigation";
 import { FloatingActions } from "@/components/FloatingActions";
 import { ContactForm } from "@/components/ContactForm";
@@ -16,13 +16,12 @@ export default function Home() {
       <section id="home" className="relative h-screen flex items-center justify-center overflow-hidden">
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
-          {/* Unsplash: Traditional Indian Chai being poured or prepared in a rustic setting */}
           <img 
             src={heroImage}
-            alt="Traditional Tea Preparation" 
-            className="w-full h-full object-cover"
+            alt="Hariom Rajwadi Tea Stall Banner" 
+            className="w-full h-full object-contain bg-[#f9b115]"
           />
-          <div className="absolute inset-0 bg-black/60 backdrop-blur-[2px]"></div>
+          <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]"></div>
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">
