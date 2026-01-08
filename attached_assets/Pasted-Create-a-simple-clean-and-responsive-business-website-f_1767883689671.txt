@@ -1,0 +1,111 @@
+Create a simple, clean, and responsive business website for a local shop named **“Hariom”**.
+
+### Website Requirements:
+
+* This is a **basic informational website**, not e-commerce.
+* Design should be **simple, clean, and professional**, suitable for a local Indian shop.
+* Mobile-first and responsive layout.
+
+### Content & Sections:
+
+1. **Home Section**
+
+   * Display the provided **shop photo of Hariom** prominently (hero section).
+   * Show shop name **Hariom** clearly.
+   * Add a short tagline like:
+     *“Trusted local shop for quality products & services.”* (can adjust if needed)
+
+2. **About Section**
+
+   * Brief description of the shop (keep it simple and friendly).
+   * Example tone: local, trustworthy, customer-focused.
+
+3. **Contact Section**
+
+   * Display the provided contact details:
+
+     * Phone number
+     * Address
+     * Email (if available)
+
+4. **Floating Social Buttons**
+
+   * Add a **floating WhatsApp icon** on the right side of the screen.
+
+     * On click → opens WhatsApp chat with the shop number.
+   * Add a **floating Instagram icon**.
+
+     * On click → opens the shop’s Instagram profile.
+   * Icons should be visible on all pages.
+
+### Design Preferences:
+
+* Use soft colors (white background with green or blue accents).
+* Simple fonts, easy to read.
+* Minimal animations (optional).
+* No unnecessary features.
+
+### Technical Notes:
+
+* Use HTML, CSS, and minimal JavaScript.
+* Images and icons should be optimized.
+* Website should load fast.
+
+The final output should be a **ready-to-host website** with clean code.
+Create a simple, clean, and responsive business website for a local shop named **“Hariom”**.
+
+### Website Requirements:
+
+* This is a **basic informational website**, not e-commerce.
+* Design should be **simple, clean, and professional**, suitable for a local Indian shop.
+* Mobile-first and responsive layout.
+
+### Content & Sections:
+
+1. **Home Section**
+
+   * Display the provided **shop photo of Hariom** prominently (hero section).
+   * Show shop name **Hariom** clearly.
+   * Add a short tagline like:
+     *“Trusted local shop for quality products & services.”* (can adjust if needed)
+
+2. **About Section**
+
+   * Brief description of the shop (keep it simple and friendly).
+   * Example tone: local, trustworthy, customer-focused.
+
+3. **Contact Section**
+
+   * Display the provided contact details:
+
+     * Phone number
+     * Address
+     * Email (if available)
+
+4. **Floating Social Buttons**
+
+   * Add a **floating WhatsApp icon** on the right side of the screen.
+
+     * On click → opens WhatsApp chat with the shop number.
+   * Add a **floating Instagram icon**.
+
+     * On click → opens the shop’s Instagram profile.
+   * Icons should be visible on all pages.
+
+### Design Preferences:
+
+* Use soft colors (white background with green or blue accents).
+* Simple fonts, easy to read.
+* Minimal animations (optional).
+* No unnecessary features.
+
+### Technical Notes:
+
+* Use HTML, CSS, and minimal JavaScript.
+* Images and icons should be optimized.
+* Website should load fast.
+
+The final output should be a **ready-to-host website** with clean code.
+
+make sure theme should be around this photo u ccan see 
+yellowish and other thing 
