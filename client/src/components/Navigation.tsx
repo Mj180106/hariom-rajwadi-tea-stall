@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-scroll";
-import { Menu, X, Coffee } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import logoImg from "@assets/image_1768027477133.png";
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -35,9 +36,7 @@ export function Navigation() {
         <div className="flex items-center justify-between">
           <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer">
             <Link to="home" smooth={true} duration={500} className="flex items-center gap-2">
-              <div className="bg-primary p-2 rounded-full text-white">
-                <Coffee size={24} />
-              </div>
+              <img src={logoImg} alt="Hariom Rajwadi Logo" className="h-12 w-auto object-contain" />
               <span className="font-display font-bold text-xl md:text-2xl text-foreground">
                 Hariom Rajwadi
               </span>

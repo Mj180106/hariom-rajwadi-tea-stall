@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import heroImage from "@assets/WhatsApp_Image_2026-01-08_at_5.48.27_PM_1767892133569.jpeg";
-import aboutImg1 from "@assets/stock_images/rajwadi_style_tea_st_3df27993.jpg";
+import chachaImg from "@assets/stock_images/indian_tea_stall_cut_c653bd9d.jpg";
 import aboutImg2 from "@assets/stock_images/rajwadi_style_tea_st_6012a270.jpg";
 import { Navigation } from "@/components/Navigation";
 import { FloatingActions } from "@/components/FloatingActions";
@@ -97,7 +97,7 @@ export default function Home() {
           >
             <div className="space-y-4">
               <img 
-                src={aboutImg1} 
+                src={chachaImg} 
                 alt="Rajwadi Tea Preparation" 
                 className="rounded-2xl shadow-xl w-full h-64 object-cover"
               />
