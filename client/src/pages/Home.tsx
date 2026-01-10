@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroImage from "@assets/WhatsApp_Image_2026-01-08_at_5.48.27_PM_1767892133569.jpeg";
+import heroImage from "@assets/image_1768028124293.png";
 import chachaImg from "@assets/stock_images/indian_tea_stall_cut_c653bd9d.jpg";
 import aboutImg2 from "@assets/stock_images/rajwadi_style_tea_st_6012a270.jpg";
 import { Navigation } from "@/components/Navigation";
@@ -23,8 +23,6 @@ export default function Home() {
             alt="Hariom Rajwadi Tea Stall Banner" 
             className="w-full h-full object-contain bg-[#f9b115]"
           />
-          {/* Mask for banner text */}
-          <div className="absolute top-[8%] left-1/2 -translate-x-1/2 w-48 h-10 bg-[#e5e5e5] z-10 hidden md:block"></div>
           <div className="absolute inset-0 bg-black/10"></div>
         </div>
 
