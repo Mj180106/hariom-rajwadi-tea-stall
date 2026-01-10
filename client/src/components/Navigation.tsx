@@ -64,7 +64,7 @@ export function Navigation() {
                 contactSection?.scrollIntoView({ behavior: 'smooth' });
               }}
             >
-              Order Now
+              Franchise
             </Button>
           </div>
 
@@ -110,7 +110,7 @@ export function Navigation() {
                   contactSection?.scrollIntoView({ behavior: 'smooth' });
                 }}
               >
-                Order Now
+                Franchise
               </Button>
             </div>
           </motion.div>
