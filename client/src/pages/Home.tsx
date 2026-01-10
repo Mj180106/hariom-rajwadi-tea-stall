@@ -23,7 +23,7 @@ export default function Home() {
             alt="Hariom Rajwadi Tea Stall Banner" 
             className="w-full h-full object-contain bg-[#f9b115]"
           />
-          <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]"></div>
+          <div className="absolute inset-0 bg-black/10"></div>
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">
