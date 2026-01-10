@@ -3,7 +3,7 @@ import { Link } from "react-scroll";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import logoImg from "@assets/image_1768028833000.png";
+import logoImg from "@assets/image_1768028965336.png";
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
