@@ -10,6 +10,7 @@ import { FloatingActions } from "@/components/FloatingActions";
 import { ContactForm } from "@/components/ContactForm";
 import { Phone, MapPin, Clock, Star, Coffee, Award, Users, CheckCircle2 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
