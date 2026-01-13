@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
 import heroImage from "@assets/image_1768028124293.png";
-import chachaImg from "@assets/stock_images/indian_tea_stall_cut_c653bd9d.jpg";
-import aboutImg2 from "@assets/stock_images/rajwadi_style_tea_st_6012a270.jpg";
+import uncleImg from "@assets/Screenshot_2026-01-13_191538_1768312070316.png";
+import chaiImg from "@assets/Screenshot_2026-01-13_191427_1768312070315.png";
+import pauhaImg from "@assets/Screenshot_2026-01-13_191415_1768312070315.png";
+import lassiImg from "@assets/stock_images/indian_lassi_in_a_tr_3f504b1f.jpg";
+import muskabunImg from "@assets/stock_images/indian_muskabun,_but_e59a9c97.jpg";
 import { Navigation } from "@/components/Navigation";
 import { FloatingActions } from "@/components/FloatingActions";
 import { ContactForm } from "@/components/ContactForm";
@@ -89,33 +92,22 @@ export default function Home() {
       <section id="about" className="py-20 md:py-32 container mx-auto px-4">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
           <motion.div 
-            className="lg:w-1/2 grid grid-cols-2 gap-4"
+            className="lg:w-1/2"
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="space-y-4">
+            <div className="relative">
               <img 
-                src={chachaImg} 
-                alt="Rajwadi Tea Preparation" 
-                className="rounded-2xl shadow-xl w-full h-64 object-cover"
+                src={uncleImg} 
+                alt="Hariom Rajwadi Founder" 
+                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
               />
-              <div className="bg-primary/10 rounded-2xl p-6 text-center">
-                <p className="text-3xl font-bold text-primary">100%</p>
-                <p className="text-xs uppercase tracking-widest font-semibold text-muted-foreground">Authentic</p>
+              <div className="absolute -bottom-6 -right-6 bg-primary p-8 rounded-2xl shadow-xl hidden md:block">
+                <p className="text-4xl font-bold text-white">100%</p>
+                <p className="text-sm uppercase tracking-widest font-semibold text-white/80">Authentic Taste</p>
               </div>
-            </div>
-            <div className="pt-8 space-y-4">
-              <div className="bg-accent/10 rounded-2xl p-6 text-center">
-                <p className="text-3xl font-bold text-accent">Fresh</p>
-                <p className="text-xs uppercase tracking-widest font-semibold text-muted-foreground">Ingredients</p>
-              </div>
-              <img 
-                src={aboutImg2} 
-                alt="Traditional Tea Stall" 
-                className="rounded-2xl shadow-xl w-full h-64 object-cover"
-              />
             </div>
           </motion.div>
 
@@ -171,10 +163,10 @@ export default function Home() {
         
         <div className="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {[
-            { name: "Rajwadi Special Chai", price: "₹25", desc: "Our signature blend with secret spices", img: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500&auto=format&fit=crop&q=60" },
-            { name: "Masala Tea", price: "₹20", desc: "Classic spiced tea with ginger and cardamom", img: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&auto=format&fit=crop&q=60" },
-            { name: "Coffee", price: "₹30", desc: "Strong and creamy brewed coffee", img: "https://images.unsplash.com/photo-1610632380989-680fe40816c6?w=500&auto=format&fit=crop&q=60" },
-            { name: "Fresh Snacks", price: "₹15+", desc: "Daily fresh snacks to accompany your tea", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&auto=format&fit=crop&q=60" }
+            { name: "Rajwadi Special Chai", price: "₹25", desc: "Our signature blend with secret spices", img: chaiImg },
+            { name: "Muskabun", price: "₹30", desc: "Fresh buttery bun, perfect with tea", img: muskabunImg },
+            { name: "Pauha", price: "₹20", desc: "Deliciously spiced flattened rice snack", img: pauhaImg },
+            { name: "Lassi", price: "₹40", desc: "Traditional sweet and creamy yogurt drink", img: lassiImg }
           ].map((item, idx) => (
             <motion.div 
               key={idx}
@@ -193,6 +185,46 @@ export default function Home() {
                     <span className="bg-primary/10 text-primary font-bold px-2 py-1 rounded text-sm">{item.price}</span>
                   </div>
                   <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* Branches Section */}
+      <section id="branches" className="py-20 bg-background">
+        <div className="container mx-auto px-4 text-center mb-16">
+          <span className="text-primary font-semibold tracking-wider text-sm uppercase">Visit Us</span>
+          <h2 className="text-4xl md:text-5xl font-display font-bold mt-2">Our Branches</h2>
+          <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">Find us at your nearest location for an authentic Rajwadi tea experience.</p>
+        </div>
+
+        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 max-w-4xl">
+          {[
+            { name: "Maninagar Branch", location: "Maninagar, Ahmedabad, Gujarat" },
+            { name: "CG Road Branch", location: "CG Road, Ahmedabad, Gujarat" }
+          ].map((branch, idx) => (
+            <motion.div
+              key={idx}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: idx * 0.1 }}
+            >
+              <Card className="hover-elevate border-border/50">
+                <CardContent className="p-8 flex items-start gap-4">
+                  <div className="bg-primary/10 p-3 rounded-full text-primary shrink-0">
+                    <MapPin size={24} />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold font-display mb-1">{branch.name}</h3>
+                    <p className="text-muted-foreground">{branch.location}</p>
+                    <div className="mt-4 flex gap-3">
+                      <Button variant="outline" size="sm" className="rounded-full">View Map</Button>
+                      <Button variant="ghost" size="sm" className="rounded-full">Get Directions</Button>
+                    </div>
+                  </div>
                 </CardContent>
               </Card>
             </motion.div>

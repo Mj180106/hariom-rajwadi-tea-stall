@@ -20,7 +20,8 @@ export function Navigation() {
   const navLinks = [
     { name: "Home", to: "home" },
     { name: "About", to: "about" },
-    { name: "Menu", to: "menu" }, // Added a menu section for visual completeness
+    { name: "Menu", to: "menu" },
+    { name: "Branches", to: "branches" },
     { name: "Contact", to: "contact" },
   ];
 
